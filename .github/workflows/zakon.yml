@@ -1,0 +1,20 @@
+name: "zákon"
+on:
+  schedule: [{cron: "1 6 * * *"}]          # after LawReplay has read the sources of the day
+  workflow_dispatch:
+concurrency: {group: law}
+permissions: {contents: write}
+jobs:
+  night:
+    name: "noc"
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {repository: feder-cr/lawreplay, path: engine}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: "Čo sa zmenilo, ako commity"
+        run: |
+          git clone --bare --depth 1 --no-single-branch "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" law
+          cd engine && python -m lawreplay nation sk law "${{ github.event.repository.name }}" ../law
+      - run: git -C law push --atomic origin main state
