@@ -1,0 +1,1 @@
+## Obmedzenia prístupu k informáciám

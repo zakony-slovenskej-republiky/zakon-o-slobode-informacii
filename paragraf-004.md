@@ -1,0 +1,9 @@
+## § 4 · Vymedzenie niektorých pojmov
+
+(1) Žiadateľom je fyzická osoba alebo právnická osoba, ktorá požiada o sprístupnenie informácie.
+
+(2) Hromadným prístupom k informáciám je prístup neobmedzeného okruhu žiadateľov pomocou telekomunikačného zariadenia,4) najmä prostredníctvom siete internetu.
+
+(3) Zverejnenou informáciou je informácia, ktorú môže každý opakovane vyhľadávať a získavať, najmä informácia publikovaná v tlači alebo vydaná na inom hmotnom nosiči dát umožňujúcom zápis a uchovanie informácie, alebo vystavená na úradnej tabuli s možnosťou voľného prístupu, alebo sprístupnená pomocou zariadenia umožňujúceho hromadný prístup, alebo umiestnená vo verejnej knižnici.5)
+
+(4) Sprievodnou informáciou je informácia, ktorá úzko súvisí s požadovanou informáciou, najmä informácia o jej existencii, pôvode, počte, dôvode odmietnutia sprístupniť informáciu, o dobe, počas ktorej odmietnutie sprístupnenia informácie trvá, a kedy bude opätovne preskúmaný.

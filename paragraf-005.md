@@ -1,0 +1,49 @@
+## § 5 · Povinné zverejňovanie informácií
+
+(1) Každá povinná osoba podľa § 2 ods. 1 a 2 je povinná zverejniť tieto informácie:
+
+a) spôsob zriadenia povinnej osoby, jej právomoci a kompetencie a popis organizačnej štruktúry,
+
+b) miesto, čas a spôsob, akým možno získavať informácie; informácie o tom, kde možno podať žiadosť, návrh, podnet, sťažnosť alebo iné podanie,
+
+c) miesto, lehota a spôsob podania opravného prostriedku a možnosti súdneho preskúmania rozhodnutia povinnej osoby vrátane výslovného uvedenia požiadaviek, ktoré musia byť splnené,
+
+d) postup, ktorý musí povinná osoba dodržiavať pri vybavovaní všetkých žiadostí, návrhov a iných podaní, vrátane príslušných lehôt, ktoré je nutné dodržať,
+
+e) prehľad predpisov, pokynov, inštrukcií, výkladových stanovísk, podľa ktorých povinná osoba koná a rozhoduje alebo ktoré upravujú práva a povinnosti fyzických osôb a právnických osôb vo vzťahu k povinnej osobe,
+
+f) sadzobník správnych poplatkov,6) ktoré povinná osoba vyberá za správne úkony, a sadzobník úhrad za sprístupňovanie informácií.
+
+(2) Národná rada Slovenskej republiky je povinná zverejniť
+
+a) termíny jej schôdzí a zasadaní výborov a návrh programu rokovania,
+
+b) zápisnice z verejných schôdzí,
+
+c) texty predložených návrhov zákonov do troch dní po ich podaní do Kancelárie Národnej rady Slovenskej republiky,
+
+d) texty schválených zákonov do troch dní po ich schválení v treťom čítaní,
+
+e) údaje o dochádzke poslancov Národnej rady Slovenskej republiky na jej schôdze a na zasadnutia jej výborov do troch dní po skončení každej schôdze Národnej rady Slovenskej republiky,
+
+f) výpisy o hlasovaní poslancov po každej schôdzi Národnej rady Slovenskej republiky okrem prípadov tajného hlasovania a hlasovania na neverejnej schôdzi.
+
+(3) Kancelária prezidenta Slovenskej republiky je povinná zverejniť
+
+a) program a výsledky pracovných ciest a prijatí prezidenta Slovenskej republiky a miesto jeho pobytu,
+
+b) podpísanie zákona alebo jeho vrátenie Národnej rade Slovenskej republiky,
+
+c) prepožičanie vyznamenania,
+
+d) vymenovanie a odvolanie štátneho funkcionára a prijatie demisie,
+
+e) odpustenie, zmiernenie alebo zahladenie trestu a nariadenie nezačínať alebo nepokračovať v trestnom konaní,
+
+f) organizačnú štruktúru a počty zamestnancov Kancelárie prezidenta Slovenskej republiky.
+
+(4) Vláda Slovenskej republiky je povinná zverejniť texty materiálov (návrhy, správy, rozbory) predložených na rokovanie vlády a prijaté uznesenia vrátane ich príloh.
+
+(5) Ministerstvá, ostatné ústredné orgány štátnej správy a orgány miestnej štátnej správy zverejňujú materiály programového, koncepčného a strategického charakteru a texty navrhovaných právnych noriem po ich uvoľnení na medzirezortné pripomienkové konanie.
+
+(6) Ustanovenia odseku 2 sa primerane použijú na zverejňovanie informácií obecnými zastupiteľstvami, mestskými zastupiteľstvami a miestnymi zastupiteľstvami7) a zastupiteľstvami samosprávy vyššieho územného celku.

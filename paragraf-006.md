@@ -1,0 +1,13 @@
+## § 6
+
+(1) Informácie podľa § 5 sa zverejňujú spôsobom umožňujúcim hromadný prístup. Táto povinnosť sa nevzťahuje na fyzické osoby a na obce, ktoré nie sú mestami.8)
+
+(2) Informácie podľa § 5 ods. 1 sa ďalej zverejňujú v sídle povinnej osoby a na všetkých jej pracoviskách na verejne prístupnom mieste.
+
+(3) Povinné osoby, ktoré prevádzkujú informačné systémy9) obsahujúce informácie, pri ktorých osobitný zákon nevylučuje verejnú prístupnosť,10) sú povinné informácie obsiahnuté v týchto registroch a zoznamoch uverejňovať na voľne prístupnej internetovej stránke. Také zverejnenie nie je porušením osobitných predpisov.9)
+
+(4) Povinné osoby môžu informácie podľa predchádzajúcich odsekov zverejniť aj ďalšími spôsobmi. Okrem informácií podľa predchádzajúcich odsekov môže povinná osoba zverejniť aj ďalšie informácie.
+
+(5) V obciach, ktoré sú vymedzené osobitným zákonom,11) povinná osoba zverejní tieto informácie aj v jazyku národnostných menšín.
+
+(6) Na obmedzenia zverejňovania informácií sa použijú ustanovenia § 8 až 12.

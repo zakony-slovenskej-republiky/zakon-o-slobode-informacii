@@ -1,0 +1,3 @@
+## § 12 · Podmienky obmedzenia
+
+Všetky obmedzenia práva na informácie vykonáva povinná osoba tak, že sprístupní požadované informácie vrátane sprievodných informácií po vylúčení tých informácií, pri ktorých to ustanovuje zákon. Oprávnenie odmietnuť sprístupnenie informácie trvá iba dovtedy, kým trvá dôvod nesprístupnenia.

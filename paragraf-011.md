@@ -1,0 +1,17 @@
+## § 11 · Ďalšie obmedzenia prístupu k informáciám
+
+(1) Povinná osoba obmedzí sprístupnenie informácie alebo informáciu nesprístupní, ak
+
+a) jej bola odovzdaná osobou, ktorej takú povinnosť zákon neukladá a ktorá na výzvu povinnej osoby písomne oznámila, že so sprístupnením informácie nesúhlasí. Ak na výzvu povinnej osoby neodpovie osoba oprávnená udeliť súhlas na sprístupnenie informácie do siedmich dní, predpokladá sa, že so sprístupnením informácie súhlasí. Na tieto následky musí byť osoba vo výzve upozornená,
+
+b) ju zverejňuje na základe osobitného zákona;22) ak je podľa takého zákona zverejňovaná vo vopred stanovenej dobe, iba do tejto doby,
+
+c) tým možno porušiť ochranu duševného vlastníctva ustanovenú osobitným predpisom23) s výnimkou, ak autor na výzvu povinnej osoby na sprístupnenie informácie udelí súhlas,
+
+d) sa týka rozhodovacej činnosti súdov a orgánov činných v trestnom konaní,24)
+
+e) sa týka miesta výskytu chránených druhov rastlín, živočíchov, nerastov a skamenelín a hrozí ich neprípustné rušenie, poškodzovanie alebo ničenie.
+
+(2) Ustanovenie písmena a) sa nepoužije, ak ide o informácie, ktoré sa získali za verejné financie, alebo ak sú to informácie týkajúce sa použitia takých prostriedkov, alebo ak ide o informácie o nakladaní s majetkom štátu alebo majetkom obce.
+
+(3) Pri sprístupňovaní informácií, ktoré získala povinná osoba od tretej osoby na plnenie úlohy na základe osobitného zákona,25) podľa ktorého sa na povinnú osobu vzťahuje povinnosť mlčanlivosti alebo iná prekážka ochraňujúca informácie pred zverejnením alebo zneužitím, ktoré však možno podľa tohto zákona sprístupniť, sprístupní povinná osoba len tie informácie, ktoré priamo súvisia s jej úlohami.

@@ -1,0 +1,9 @@
+## § 18 · Vybavenie žiadosti a vydanie rozhodnutia
+
+(1) Ak povinná osoba poskytne žiadateľovi požadované informácie v rozsahu a spôsobom podľa § 16 v zákonom stanovenej lehote, urobí rozhodnutie zápisom v spise. Proti takému rozhodnutiu nemožno podať opravný prostriedok.
+
+(2) Ak povinná osoba žiadosti nevyhovie hoci len sčasti, vydá o tom v zákonom stanovenej lehote písomné rozhodnutie. Rozhodnutie nevydá v prípade, ak žiadosť bola odložená (§ 14 ods. 3).
+
+(3) Ak povinná osoba v lehote na vybavenie žiadosti neposkytla informácie či nevydala rozhodnutie a ani informáciu nesprístupnila, predpokladá sa, že vydala rozhodnutie, ktorým odmietla poskytnúť informáciu. Za deň doručenia rozhodnutia sa v tomto prípade považuje tretí deň od uplynutia lehoty na vybavenie žiadosti (§ 17).
+
+(4) Ak povinná osoba (§ 2 ods. 3) žiadosti nevyhovie hoci len sčasti, dá bezodkladne, najneskôr do troch dní, osobe, ktorá ju založila alebo s ktorou uzavrela zmluvu o plnení úloh na úseku starostlivosti o životné prostredie, podnet na vydanie rozhodnutia (ods. 2).

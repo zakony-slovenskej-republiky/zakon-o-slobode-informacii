@@ -1,0 +1,13 @@
+## § 17 · Lehoty na vybavenie žiadosti
+
+(1) Žiadosť o sprístupnenie informácií povinná osoba vybaví bez zbytočného odkladu, najneskôr do desiatich dní odo dňa podania žiadosti alebo odo dňa odstránenia nedostatkov žiadosti (§ 14 ods. 2 a 3), ak tento zákon neustanovuje inak.
+
+(2) Zo závažných dôvodov môže povinná osoba predĺžiť lehotu (ods. 1), najviac však o desať dní. Závažnými dôvodmi sú:
+
+a) vyhľadávanie a zber požadovaných informácií na inom mieste, ako je sídlo povinnej osoby vybavujúcej žiadosť,
+
+b) vyhľadávanie a zber väčšieho počtu oddelených alebo odlišných informácií požadovaných na sprístupnenie v jednej žiadosti,
+
+c) preukázateľné technické problémy spojené s vyhľadávaním a sprístupňovaním informácie, o ktorých možno predpokladať, že ich možno odstrániť v rámci predĺženej lehoty.
+
+(3) Predĺženie lehoty povinná osoba oznámi žiadateľovi bezodkladne, najneskôr pred uplynutím lehoty (ods. 1). V oznámení uvedie dôvody, ktoré viedli k predĺženiu lehoty.

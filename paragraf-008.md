@@ -1,0 +1,3 @@
+## § 8 · Ochrana utajovaných skutočností
+
+Ak je požadovaná informácia v súlade s právnymi predpismi označená za štátne tajomstvo alebo služobné tajomstvo, alebo za skutočnosť podliehajúcu šifrovej ochrane informácií, alebo patrí do bankového alebo daňového tajomstva, ku ktorým žiadateľ nemá oprávnený prístup, povinná osoba ju nesprístupní s uvedením odkazu na príslušný právny predpis.12)

@@ -1,0 +1,3 @@
+## § 23 · Zrušovacie ustanovenie
+
+Zrušuje sa zákon Národnej rady Slovenskej republiky č. 171/1998 Z. z. o prístupe k informáciám o životnom prostredí.

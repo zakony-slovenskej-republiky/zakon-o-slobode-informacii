@@ -1,0 +1,7 @@
+## § 3
+
+(1) Každý má právo na prístup k informáciám, ktoré majú povinné osoby k dispozícii.
+
+(2) Povinná osoba podľa § 2 ods. 3 sprístupní iba informácie o hospodárení s verejnými prostriedkami, nakladaní s majetkom štátu alebo majetkom obce a o obsahu, plnení a činnostiach vykonávaných na základe uzatvorenej zmluvy.
+
+(3) Informácie sa sprístupňujú bez preukázania právneho alebo iného dôvodu alebo záujmu, pre ktorý sa informácia požaduje.

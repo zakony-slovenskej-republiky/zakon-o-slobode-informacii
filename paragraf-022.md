@@ -1,0 +1,5 @@
+## § 22 · Spoločné prechodné a záverečné ustanovenia
+
+(1) Ak nie je v tomto zákone ustanovené inak, použijú sa na konanie podľa tohto zákona všeobecné predpisy o správnom konaní.28)
+
+(2) Sprístupňovanie informácií zo štátnych archívov upravuje osobitný predpis.29)

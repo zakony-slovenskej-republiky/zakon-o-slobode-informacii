@@ -1,0 +1,1 @@
+## Sprístupňovanie informácií na žiadosť

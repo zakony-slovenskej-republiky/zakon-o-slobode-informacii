@@ -1,0 +1,9 @@
+## § 2 · Povinné osoby
+
+(1) Osobami povinnými podľa tohto zákona sprístupňovať informácie (ďalej len „povinné osoby“) sú štátne orgány, obce, ako aj tie právnické osoby a fyzické osoby, ktorým zákon zveruje právomoc rozhodovať o právach a povinnostiach fyzických osôb alebo právnických osôb v oblasti verejnej správy, a to iba v rozsahu tejto ich rozhodovacej činnosti.
+
+(2) Povinnými osobami sú ďalej právnické osoby zriadené zákonom a právnické osoby zriadené štátnym orgánom alebo obcou podľa osobitného zákona.2)
+
+(3) Povinnými osobami sú ďalej aj právnické osoby založené povinnými osobami podľa odseku 1 a 2, ktoré hospodária s verejnými financiami alebo nakladajú s majetkom štátu alebo majetkom obcí.
+
+(4) Osobitný zákon môže ustanoviť povinnosť sprístupňovať informácie aj inej právnickej osobe alebo fyzickej osobe.3)

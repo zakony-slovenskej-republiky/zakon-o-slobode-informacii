@@ -1,0 +1,7 @@
+## § 16 · Spôsob sprístupnenia informácií na žiadosť
+
+(1) Informácie sa sprístupňujú najmä ústne, nahliadnutím do spisu vrátane možnosti vyhotoviť si odpis alebo výpis, odkopírovaním informácií na technický nosič dát, sprístupnením kópií predlôh s požadovanými informáciami, telefonicky, faxom, poštou, elektronickou poštou. Ak informáciu nemožno sprístupniť spôsobom určeným žiadateľom, dohodne povinná osoba so žiadateľom iný spôsob sprístupnenia informácie.
+
+(2) Povinná osoba umožní každému bez preukázania právneho alebo iného dôvodu alebo záujmu nahliadnuť, robiť si výpisy alebo odpisy alebo kópie zo spisov a z dokumentácie.
+
+(3) Povinná osoba pritom urobí opatrenia, aby nazretím do dokumentácie neboli porušené povinnosti podľa § 8 až 12.
