@@ -30,7 +30,6 @@
 - [§ 23 · Zrušovacie ustanovenie](paragraf-023.md)
 - [Čl. II](článok-II.md)
 - [Čl. III](článok-III.md)
-- [Čl. IV](článok-IV.md)
 - [Čl. V](článok-V.md)
 - [Čl. VI](článok-VI.md)
 - [záver](ostatné/záver.md)
