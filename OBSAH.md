@@ -57,6 +57,7 @@
 - [22)](ostatné/poznámka-22.md)
 - [23)](ostatné/poznámka-23.md)
 - [24)](ostatné/poznámka-24.md)
+- [24a)](ostatné/poznámka-24a.md)
 - [25)](ostatné/poznámka-25.md)
 - [26)](ostatné/poznámka-26.md)
 - [27)](ostatné/poznámka-27.md)

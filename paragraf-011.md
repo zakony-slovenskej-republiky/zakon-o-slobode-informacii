@@ -8,9 +8,11 @@ b) ju zverejňuje na základe osobitného zákona;22) ak je podľa takého záko
 
 c) tým možno porušiť ochranu duševného vlastníctva ustanovenú osobitným predpisom23) s výnimkou, ak autor na výzvu povinnej osoby na sprístupnenie informácie udelí súhlas,
 
-d) sa týka rozhodovacej činnosti súdov a orgánov činných v trestnom konaní,24)
+d) sa týka neverejného konania, rozhodovania alebo dohľadu, ktoré podľa osobitného zákona24) vykonáva súd, orgán činný v trestnom konaní alebo orgán verejnej správy,
 
-e) sa týka miesta výskytu chránených druhov rastlín, živočíchov, nerastov a skamenelín a hrozí ich neprípustné rušenie, poškodzovanie alebo ničenie.
+e) sa týka miesta výskytu chránených druhov rastlín, živočíchov, nerastov a skamenelín a hrozí ich neprípustné rušenie, poškodzovanie alebo ničenie,
+
+f) by to bolo v rozpore s právne záväznými aktmi Európskych spoločenstiev a Európskej únie alebo s medzinárodnou zmluvou, ktorou je Slovenská republika viazaná,24a)
 
 (2) Ustanovenie písmena a) sa nepoužije, ak ide o informácie, ktoré sa získali za verejné financie, alebo ak sú to informácie týkajúce sa použitia takých prostriedkov, alebo ak ide o informácie o nakladaní s majetkom štátu alebo majetkom obce.
 
