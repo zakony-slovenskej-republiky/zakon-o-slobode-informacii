@@ -1,4 +1,4 @@
-## § 22 · Spoločné prechodné a záverečné ustanovenia
+## § 22
 
 (1) Ak nie je v tomto zákone ustanovené inak, použijú sa na konanie podľa tohto zákona všeobecné predpisy o správnom konaní.28)
 

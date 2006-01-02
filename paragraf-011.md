@@ -6,13 +6,15 @@ a) jej bola odovzdaná osobou, ktorej takú povinnosť zákon neukladá a ktorá
 
 b) ju zverejňuje na základe osobitného zákona;22) ak je podľa takého zákona zverejňovaná vo vopred stanovenej dobe, iba do tejto doby,
 
-c) tým možno porušiť ochranu duševného vlastníctva ustanovenú osobitným predpisom23) s výnimkou, ak autor na výzvu povinnej osoby na sprístupnenie informácie udelí súhlas,
+c) tým možno porušiť ochranu duševného vlastníctva ustanovenú osobitným predpisom23) s výnimkou, ak osoba oprávnená podľa týchto osobitných predpisov23) na výzvu povinnej osoby na sprístupnenie informácie udelí súhlas,
 
-d) sa týka neverejného konania, rozhodovania alebo dohľadu, ktoré podľa osobitného zákona24) vykonáva súd, orgán činný v trestnom konaní alebo orgán verejnej správy,
+d) sa týka rozhodovacej činnosti súdu vrátane medzinárodných súdnych orgánov, alebo orgánu činného v trestnom konaní podľa osobitných predpisov24) okrem informácie o rozhodnutí alebo o výsledku konania, ak jej sprístupnenie nezakazujú osobitné predpisy,24)
 
 e) sa týka miesta výskytu chránených druhov rastlín, živočíchov, nerastov a skamenelín a hrozí ich neprípustné rušenie, poškodzovanie alebo ničenie,
 
 f) by to bolo v rozpore s právne záväznými aktmi Európskych spoločenstiev a Európskej únie alebo s medzinárodnou zmluvou, ktorou je Slovenská republika viazaná,24a)
+
+g) sa týka výkonu kontroly, dohľadu alebo dozoru orgánom verejnej moci podľa osobitných predpisov24b) okrem informácie o rozhodnutí alebo o inom výsledku kontroly, dohľadu alebo dozoru, ak jej sprístupnenie nezakazujú osobitné predpisy.24b)
 
 (2) Ustanovenie písmena a) sa nepoužije, ak ide o informácie, ktoré sa získali za verejné financie, alebo ak sú to informácie týkajúce sa použitia takých prostriedkov, alebo ak ide o informácie o nakladaní s majetkom štátu alebo majetkom obce.
 
