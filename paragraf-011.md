@@ -14,7 +14,9 @@ e) sa týka miesta výskytu chránených druhov rastlín, živočíchov, nerasto
 
 f) by to bolo v rozpore s právne záväznými aktmi Európskych spoločenstiev a Európskej únie alebo s medzinárodnou zmluvou, ktorou je Slovenská republika viazaná,24a)
 
-g) sa týka výkonu kontroly, dohľadu alebo dozoru orgánom verejnej moci podľa osobitných predpisov24b) okrem informácie o rozhodnutí alebo o inom výsledku kontroly, dohľadu alebo dozoru, ak jej sprístupnenie nezakazujú osobitné predpisy.24b)
+g) sa týka výkonu kontroly, dohľadu alebo dozoru orgánom verejnej moci podľa osobitných predpisov24b) okrem informácie o rozhodnutí alebo o inom výsledku kontroly, dohľadu alebo dozoru, ak jej sprístupnenie nezakazujú osobitné predpisy,24b)
+
+h) ide o dokumentáciu, ktorá obsahuje informácie, ktorých zverejnenie by sa mohlo použiť na plánovanie a vykonanie činností s cieľom spôsobiť narušenie alebo zničenie jadrového zariadenia alebo objektov osobitnej dôležitosti a ďalších dôležitých objektov podľa osobitných predpisov.24c)
 
 (2) Ustanovenie písmena a) sa nepoužije, ak ide o informácie, ktoré sa získali za verejné financie, alebo ak sú to informácie týkajúce sa použitia takých prostriedkov, alebo ak ide o informácie o nakladaní s majetkom štátu alebo majetkom obce.
 
