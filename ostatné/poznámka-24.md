@@ -1,3 +1,5 @@
 ## 24)
 
-Napríklad Trestný poriadok, Občiansky súdny poriadok, zákon č. 757/2004 Z. z. o súdoch a o zmene a doplnení niektorých zákonov, zákon Národnej rady Slovenskej republiky č. 38/1993 Z. z. o organizácii Ústavného súdu Slovenskej republiky, o konaní pred ním a o postavení jeho sudcov v znení neskorších predpisov.
+§ 82a ods. 5 zákona č. 757/2004 Z. z. o súdoch a o zmene a doplnení niektorých zákonov v znení zákona č. 33/2011 Z. z.
+
+§ 55m ods. 5 zákona č. 153/2001 Z. z. o prokuratúre v znení zákona č. 220/2011 Z. z.

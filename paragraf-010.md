@@ -12,4 +12,4 @@ c) ktorá sa získala za verejné prostriedky,7a) alebo sa týka používania ve
 
 d) o štátnej pomoci21) a informácie podľa § 3 ods. 2.
 
-(3) Porušením alebo ohrozením obchodného tajomstva nie je ani zverejnenie zmluvy podľa § 5a ods. 1.
+(3) Porušením alebo ohrozením obchodného tajomstva nie je ani zverejnenie zmluvy podľa § 5a.
