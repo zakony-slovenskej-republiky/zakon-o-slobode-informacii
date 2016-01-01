@@ -1,3 +1,3 @@
 ## 27p)
 
-§ 2 ods. 2 zákona č. 213/1997 Z. z. o neziskových organizáciách poskytujúcich všeobecne prospešné služby v znení zákona č. 35/2002 Z. z.
+§ 2 ods. 1 zákona č. 663/2007 Z. z. o minimálnej mzde v znení zákona č. 460/2008 Z. z.
