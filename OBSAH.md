@@ -115,7 +115,6 @@
 - [24c)](ostatné/poznámka-24c.md)
 - [25)](ostatné/poznámka-25.md)
 - [26)](ostatné/poznámka-26.md)
-- [27)](ostatné/poznámka-27.md)
 - [27a)](ostatné/poznámka-27a.md)
 - [27b)](ostatné/poznámka-27b.md)
 - [27c)](ostatné/poznámka-27c.md)
