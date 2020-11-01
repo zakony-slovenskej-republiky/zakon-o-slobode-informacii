@@ -85,6 +85,7 @@
 - [7fa)](ostatné/poznámka-7fa.md)
 - [7fb)](ostatné/poznámka-7fb.md)
 - [7g)](ostatné/poznámka-7g.md)
+- [7h)](ostatné/poznámka-7h.md)
 - [8)](ostatné/poznámka-8.md)
 - [9)](ostatné/poznámka-9.md)
 - [10)](ostatné/poznámka-10.md)
