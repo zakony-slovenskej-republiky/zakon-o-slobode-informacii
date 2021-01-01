@@ -58,6 +58,7 @@
 - [Príloha k zákonu č. 211/2000 Z. z. v znení neskorších predpisov](ostatné/príloha.md)
 - [1)](ostatné/poznámka-1.md)
 - [2)](ostatné/poznámka-2.md)
+- [2a)](ostatné/poznámka-2a.md)
 - [3)](ostatné/poznámka-3.md)
 - [3a)](ostatné/poznámka-3a.md)
 - [4)](ostatné/poznámka-4.md)
