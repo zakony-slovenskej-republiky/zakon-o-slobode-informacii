@@ -1,5 +1,3 @@
 ## 27o)
 
-§ 6 zákona č. 275/2006 Z. z. v znení zákona č. 570/2009 Z. z.
-
-Výnos Ministerstva financií Slovenskej republiky č. 55/2014 Z. z.
+§ 24 ods. 1 a 2 zákona č. 95/2019 Z. z.
