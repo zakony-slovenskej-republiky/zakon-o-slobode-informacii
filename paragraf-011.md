@@ -23,3 +23,5 @@ i) ide o dokumentáciu, ktorá obsahuje informácie, ktorých zverejnenie by sa 
 (2) Ustanovenie písmena a) sa nepoužije, ak ide o informácie, ktoré sa získali za verejné prostriedky,7a) alebo sa týkajú používania verejných prostriedkov, nakladania s majetkom štátu, majetkom obce, majetkom vyššieho územného celku alebo majetkom právnických osôb zriadených zákonom, na základe zákona alebo nakladania s finančnými prostriedkami Európskej únie.
 
 (3) Pri sprístupňovaní informácií, ktoré získala povinná osoba od tretej osoby na plnenie úlohy na základe osobitného zákona,25) podľa ktorého sa na povinnú osobu vzťahuje povinnosť mlčanlivosti alebo iná prekážka ochraňujúca informácie pred zverejnením alebo zneužitím, ktoré však možno podľa tohto zákona sprístupniť, sprístupní povinná osoba len tie informácie, ktoré priamo súvisia s jej úlohami.
+
+(4) Vykonávanie kontroly, dohľadu alebo dozoru orgánom verejnej moci podľa osobitných predpisov24b) nemôže byť dôvodom na nesprístupnenie informácie, ktorá vznikla pred začatím kontroly, dohľadu alebo dozoru, ak jej sprístupnenie nezakazujú osobitné predpisy.24b)

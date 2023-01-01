@@ -4,6 +4,10 @@
 
 (2) Povinnými osobami sú ďalej právnické osoby zriadené zákonom a právnické osoby zriadené štátnym orgánom, vyšším územným celkom alebo obcou podľa osobitného zákona.2)
 
-(3) Povinnými osobami sú ďalej aj právnické osoby založené povinnými osobami podľa odseku 1 a 2 a zdravotné poisťovne.2a)
+(3) Povinnými osobami sú ďalej zdravotné poisťovne.2a) Povinnými osobami sú ďalej aj právnické osoby, ak v nich povinné osoby podľa odsekov 1 a 2 majú samostatne alebo spoločne aspoň väčšinovú priamu alebo nepriamu účasť, a ak súčasne
+
+a) sú kontrolované povinnou osobou podľa odsekov 1 a 2, alebo
+
+b) povinná osoba podľa odsekov 1 a 2 priamo alebo nepriamo navrhuje alebo ustanovuje viac ako polovicu členov ich riadiaceho orgánu alebo kontrolného orgánu.
 
 (4) Osobitný zákon môže ustanoviť povinnosť sprístupňovať informácie aj inej právnickej osobe alebo fyzickej osobe.3)
