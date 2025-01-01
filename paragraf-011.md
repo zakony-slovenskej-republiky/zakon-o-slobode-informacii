@@ -18,7 +18,9 @@ g) by to bolo v rozpore s právne záväznými aktmi Európskych spoločenstiev 
 
 h) sa týka výkonu kontroly, dohľadu alebo dozoru orgánom verejnej moci podľa osobitných predpisov24b) okrem informácie o rozhodnutí alebo o inom výsledku kontroly, dohľadu alebo dozoru, ak jej sprístupnenie nezakazujú osobitné predpisy,24b)
 
-i) ide o dokumentáciu, ktorá obsahuje informácie, ktorých zverejnenie by sa mohlo použiť na plánovanie a vykonanie činností s cieľom spôsobiť narušenie alebo zničenie jadrového zariadenia alebo objektov osobitnej dôležitosti a ďalších dôležitých objektov podľa osobitných predpisov.24c)
+i) ide o dokumentáciu, ktorá obsahuje informácie, ktorých zverejnenie by sa mohlo použiť na plánovanie a vykonanie činností s cieľom spôsobiť narušenie alebo zničenie jadrového zariadenia alebo objektov osobitnej dôležitosti a ďalších dôležitých objektov podľa osobitných predpisov,24c)
+
+j) ide o bezpečnostnú dokumentáciu alebo o auditné správy na úseku kritickej infraštruktúry alebo kybernetickej bezpečnosti.
 
 (2) Ustanovenie písmena a) sa nepoužije, ak ide o informácie, ktoré sa získali za verejné prostriedky,7a) alebo sa týkajú používania verejných prostriedkov, nakladania s majetkom štátu, majetkom obce, majetkom vyššieho územného celku alebo majetkom právnických osôb zriadených zákonom, na základe zákona alebo nakladania s finančnými prostriedkami Európskej únie.
 
