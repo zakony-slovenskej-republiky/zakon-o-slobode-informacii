@@ -52,6 +52,7 @@
 - [§ 22f · Prechodné ustanovenie k úpravám účinným od 1. januára 2016](paragraf-022f.md)
 - [§ 22g · Prechodné ustanovenie k úpravám účinným od 1. augusta 2022](paragraf-022g.md)
 - [§ 22h · Prechodné ustanovenie k úpravám účinným od 1. januára 2023](paragraf-022h.md)
+- [§ 22i · Prechodné ustanovenie k úpravám účinným od 1. marca 2025](paragraf-022i.md)
 - [§ 23 · Zrušovacie ustanovenie](paragraf-023.md)
 - [Čl. II](článok-II.md)
 - [Čl. III](článok-III.md)
