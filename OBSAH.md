@@ -85,6 +85,7 @@
 - [7cg)](ostatné/poznámka-7cg.md)
 - [7ch)](ostatné/poznámka-7ch.md)
 - [7ci)](ostatné/poznámka-7ci.md)
+- [7cj)](ostatné/poznámka-7cj.md)
 - [7d)](ostatné/poznámka-7d.md)
 - [7e)](ostatné/poznámka-7e.md)
 - [7f)](ostatné/poznámka-7f.md)

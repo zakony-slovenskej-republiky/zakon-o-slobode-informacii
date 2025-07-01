@@ -46,7 +46,9 @@ q) zmluva týkajúca sa vyporiadania vlastníctva nehnuteľností do vlastníctv
 
 r) zmluva, ktorej predmetom je umelecký výkon alebo použitie umeleckého výkonu7ch) a zmluva, ktorú uzatvára povinná osoba s fyzickou osobou inej umeleckej profesie,7ci)
 
-s) zmluva týkajúca sa razby mincí, medailí, žetónov alebo obdobných predmetov.
+s) zmluva týkajúca sa razby mincí, medailí, žetónov alebo obdobných predmetov,
+
+t) zmluva o pôžičke, ktorej účelom je vrátenie hodnoty poskytnutého preddavku na úhradu paušálnej odmeny správcu podľa osobitného predpisu.7cj)
 
 (6) Povinne zverejňovanou zmluvou nie je ani zmluva, ktorú uzaviera povinná osoba podľa § 2 ods. 4 s osobou, ktorá nie je povinnou osobou; to neplatí, ak ide o povinne zverejňovanú zmluvu podľa odseku 2.
 
