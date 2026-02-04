@@ -10,10 +10,4 @@ a) sú kontrolované povinnou osobou podľa odsekov 1 a 2, alebo
 
 b) povinná osoba podľa odsekov 1 a 2 priamo alebo nepriamo navrhuje alebo ustanovuje viac ako polovicu členov ich riadiaceho orgánu alebo kontrolného orgánu.
 
-(4) Povinnými osobami sú ďalej mimovládne neziskové organizácie,2b) ktorým povinné osoby podľa odsekov 1 a 2 poskytli verejné prostriedky,7a) alebo ktorým povinné osoby podľa odseku 3 poskytli prostriedky pri hospodárení s verejnými prostriedkami, nakladaní s majetkom štátu, majetkom obce alebo majetkom vyššieho územného celku, ak im
-
-a) bol poskytnutý jednorazový príspevok z verejných prostriedkov v sume najmenej 3 300 eur, alebo
-
-b) v rámci jedného rozpočtového roka boli poskytnuté verejné prostriedky v úhrnnej sume najmenej 10 000 eur.
-
-(5) Osobitný zákon môže ustanoviť povinnosť sprístupňovať informácie aj inej právnickej osobe alebo fyzickej osobe.3)
+(4) Osobitný zákon môže ustanoviť povinnosť sprístupňovať informácie aj inej právnickej osobe alebo fyzickej osobe.3)
